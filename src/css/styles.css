@@ -1,0 +1,415 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --radius: 0.5rem;
+  --border: hsl(214.3, 31.8%, 91.4%);
+  --ring: hsl(262, 100%, 76%);
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(222.2, 84%, 4.9%);
+  --muted: hsl(210, 40%, 96.1%);
+  --muted-foreground: hsl(215.4, 16.3%, 46.9%);
+  --card: hsl(0, 0%, 100%);
+  --primary: hsl(222.2, 47.4%, 11.2%);
+  --primary-foreground: hsl(210, 40%, 98%);
+  
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 0.75rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  
+  --font-xs: 0.75rem;
+  --font-sm: 0.875rem;
+  --font-md: 1rem;
+  --font-lg: 1.25rem;
+  --font-xl: 1.5rem;
+  --font-2xl: 1.875rem;
+  --font-3xl: 2rem;
+  
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  
+  --transition: all 0.2s;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #fda085 100%);
+  background-size: 400% 400%;
+  font-family: "Inter", "Segoe UI", sans-serif;  
+  text-align: center;    
+  padding-bottom: 100px;
+  min-height: 100vh;
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  display: flex;  
+  justify-content: center;
+  flex-direction: column;
+  padding: var(--spacing-2xl) var(--spacing-md);      
+}
+
+.devicon-github-original{
+  font-size: var(--font-3xl);
+  margin-bottom: var(--spacing-xl);
+  color: #FFFFFF;
+}
+
+.section{
+  padding: 4rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.container {
+  width: 90%;
+  max-width: 64rem;
+  background: rgba(255, 255, 255, 0.98);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: var(--radius);
+  padding: var(--spacing-xl);
+  margin: 0 auto;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+}
+
+.container header {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: var(--spacing-xl) 0;
+  width: 100%;
+}
+
+.container header h2 {
+  font-size: var(--font-2xl);
+  font-weight: 700;
+  margin-bottom: var(--spacing-xl);
+  letter-spacing: -0.025em;
+}
+
+.container header #input-search {
+  width: 100%;
+  max-width: 24rem;
+  font-size: var(--font-sm);
+  padding: 0.625rem var(--font-sm);
+  margin: var(--spacing-sm) 0 var(--spacing-md);
+  border-radius: calc(var(--radius) - 2px);
+  border: 1px solid #989797;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: inherit;
+  outline: none;
+}
+
+.container header #input-search:focus {
+  border-color: var(--ring);
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.container header #input-search::placeholder {
+  color: var(--muted-foreground);
+}
+
+.container header .search-hint {
+  font-size: var(--font-sm);
+  color: #000000;
+  margin: 0 0 var(--spacing-lg);
+  letter-spacing: -0.01em;
+}
+
+.container header #btn-search {
+  width: 100%;
+  max-width: 12rem;
+  font-size: var(--font-sm);
+  font-weight: 500;
+  margin: var(--spacing-lg) auto 0;
+  padding: 0.625rem var(--spacing-md);
+  border-radius: calc(var(--radius) - 2px);
+  cursor: pointer;
+  border: 1px solid transparent;
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.container header #btn-search:hover {
+  background: #667eea;
+  box-shadow: var(--shadow-sm);
+}
+
+.container .profile-results.hide {
+  display: none;
+}
+
+/* ====== Reset básico e tokens ====== */
+:root{
+  --bg: #f5f6fa;
+  --card: #ffffff;
+  --text: #1f2937;         /* cinza-900 */
+  --muted: #6b7280;        /* cinza-500 */
+  --border: #e5e7eb;       /* cinza-200 */
+  --primary: #7c3aed;      /* roxo */
+  --primary-2: #a855f7;    /* roxo claro */
+  --shadow: 0 10px 25px rgba(17, 24, 39, .08);
+}
+
+
+/* ====== Card do perfil ====== */
+.profile-card{
+  max-width: 720px;
+  margin: 32px auto;
+  padding: 32px 28px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+/* Avatar circular com aro branco e leve sombra */
+.profile-avatar{
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 16px auto;
+  border: 4px solid #fff;
+  box-shadow: 0 6px 16px rgba(0,0,0,.08);
+}
+
+/* Nome e bio */
+.profile-name{
+  font-size: 1.5rem;      /* ~24px */
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 8px 0 6px;
+  color: var(--text);
+}
+
+.profile-bio{
+  margin: 0 auto 18px;
+  color: var(--muted);
+  font-size: .95rem;
+}
+
+/* ====== Métricas (Repos, Followers, Following) ====== */
+.profile-stats{
+  list-style: none;
+  margin: 22px auto 10px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 18px;
+  max-width: 520px;
+}
+
+/* Cada item vira uma “plaquinha” suave */
+.profile-stats li{
+  background: linear-gradient(180deg, #f9fafb 0%, #f3f4f6 100%);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 10px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, .04);
+  /* truque: rótulo pequeno + número grande */
+  font-size: 1.8rem;         /* deixa o número grande */
+  font-weight: 700;
+  color: #111827;
+}
+
+/* rótulos (o <strong>) pequenos e em roxo, acima do número */
+.profile-stats li strong{
+  display: block;
+  font-size: .72rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+/* ====== Botão/link para o GitHub ====== */
+.profile-link{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 22px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background-image: linear-gradient(90deg, var(--primary), var(--primary-2));
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform .12s ease, box-shadow .12s ease, filter .12s ease;
+  box-shadow: 0 10px 20px rgba(124, 58, 237, .25);
+}
+
+.profile-link:hover{
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+.profile-link:active{
+  transform: translateY(0);
+}
+
+/* ====== Detalhes de “look” parecidos com o print ====== */
+.profile-card::before{
+  content: "";
+  display: block;
+  height: 1px;
+  width: 100%;
+  background: var(--border);
+  margin: 12px 0 24px;
+  opacity: .6;
+}
+
+/* ====== Responsivo ====== */
+@media (max-width: 600px){
+  .profile-card{ 
+    margin: 20px 12px; 
+    padding: 24px 18px; 
+  }
+  .profile-avatar{ width: 108px; height: 108px; }
+  .profile-name{ font-size: 1.35rem; }
+  .profile-stats{
+    grid-template-columns: 1fr;
+    gap: 12px;
+    max-width: 380px;
+  }
+  .profile-stats li{ font-size: 1.6rem; }
+}
+
+/* ====== Animação suave de entrada (opcional) ====== */
+.profile-card, .profile-avatar, .profile-name, .profile-bio, .profile-stats li, .profile-link{
+  animation: fadeUp .28s ease both;
+}
+.profile-stats li{ animation-delay: .04s; }
+.profile-link{ animation-delay: .06s; }
+
+@keyframes fadeUp{
+  from{ opacity: 0; transform: translateY(6px); }
+  to{ opacity: 1; transform: translateY(0); }
+}
+
+.loading {
+    display: block;
+    margin-top: 2rem;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--primary);
+}
+
+/* ===== Bloco "Repositórios" ===== */
+/* ===========================
+   FIX do container (não encolher filhos)
+   =========================== */
+.container{
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;              /* <- em vez de center */
+}
+
+/* ===========================
+   Seção: Repositórios (layout + visual)
+   =========================== */
+.profile-repositories{
+  width: 100%;
+  margin: 32px 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+
+.profile-repositories > h2{
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 18px;
+}
+
+/* GRID lado a lado (3/2/1 colunas) */
+.profile-repositories .repositories{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(280px, 1fr)); /* 3 colunas no desktop */
+  gap: 20px;
+  width: 100%;
+}
+
+/* Tablet: 2 colunas */
+@media (max-width: 960px){
+  .profile-repositories .repositories{
+    grid-template-columns: repeat(2, minmax(260px, 1fr));
+  }
+}
+
+/* Mobile: 1 coluna */
+@media (max-width: 600px){
+  .profile-repositories .repositories{
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Card individual (igual ao print: branco, borda, sombra leve) */
+.repository-card{
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: 0 6px 14px rgba(15,23,42,.06);
+  transition: transform .15s ease, box-shadow .15s ease;
+  width: auto;                         /* importante: usa a célula do grid */
+}
+
+.repository-card:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 12px 22px rgba(15,23,42,.09);
+}
+
+/* Título do repo alinhado à esquerda (como no print) */
+.repository-card h3{
+  margin: 2px 0 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+  text-transform: none;
+  overflow-wrap: anywhere;             /* nomes longos não quebram layout */
+}
+
+/* “Pílulas” de métricas (linhas cinza claro) */
+.repository-stats{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.repository-stats span{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #eef2f7;                 /* cinza clarinho */
+  color: #4b5563;
+  font-size: .92rem;
+  line-height: 1;
+}
+
+/* Link opcional do repositório */
+.repository-link{
+  display: inline-block;
+  margin-top: 8px;
+  color: #7c3aed;                       /* roxo */
+  font-weight: 600;
+  text-decoration: none;
+}
+.repository-link:hover{ text-decoration: underline; }
